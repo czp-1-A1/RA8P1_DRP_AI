@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Secure zone files (Renesas)
+.secure_azone
+.secure_rzone
+.secure_xml
+
+# Build outputs
+build/
+Debug/
+Release/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.out
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

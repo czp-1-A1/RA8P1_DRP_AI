@@ -1,0 +1,2 @@
+/* Board-specific physical memory guardrails. */
+ASSERT(__ddsc_SDRAM_END <= (SDRAM_START + 0x01000000), "SDRAM usage exceeds the board's physical 16 MiB SDRAM");

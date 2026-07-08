@@ -1,0 +1,54 @@
+#ifndef APP_CONFIG_H_
+#define APP_CONFIG_H_
+
+#include <stddef.h>
+#include <stdint.h>
+
+#include "power_diag_config.h"
+#include "hal_data.h"
+
+#define APP_DISPLAY_WIDTH              (1024U)
+#define APP_DISPLAY_HEIGHT             (600U)
+#define APP_CAMERA_WIDTH               (800U)
+#define APP_CAMERA_HEIGHT              (600U)
+#define APP_CAMERA_YUV422_BYTES        (APP_CAMERA_WIDTH * APP_CAMERA_HEIGHT * 2U)
+#define APP_CAMERA_FLIP_VERTICAL       (1U)
+#define APP_CAMERA_MIRROR_HORIZONTAL   (1U)
+#define APP_CAMERA_OV5640_TEST_PATTERN (0U)
+#define APP_CAMERA_OV5640_AF_DIAGNOSTIC (1U)
+#define APP_CAMERA_OV5640_AF_LOAD_ON_BOOT (1U)
+#define APP_CAMERA_OV5640_AF_TRIGGER_ON_BOOT (1U)
+#define APP_CAMERA_OV5640_AF_TIMEOUT_MS (5000U)
+#define APP_CAMERA_CAPTURE_TIMEOUT_MS   (2500U)
+#define APP_CAMERA_CAPTURE_RETRIES      (3U)
+#define APP_CAMERA_RUN_INFERENCE_ON_BOOT (0U)
+#define APP_CAMERA_PREVIEW_ENABLE       (0U)
+#define APP_MODEL_EVAL_OSPI_BASE        (0x80200000UL)
+#define APP_UI_ASSET_OSPI_BASE          (0x81000000UL)
+#define APP_UI_ASSET_OSPI_WINDOW_BYTES  (0x02000000UL)
+#define APP_MODEL_EVAL_MAX_SAMPLES      (600U)
+#define APP_MODEL_EVAL_VALIDATE_FULL_CRC (0U)
+#define APP_DISPLAY_RGB565_BYTES       (DISPLAY_BUFFER_STRIDE_BYTES_INPUT0 * DISPLAY_VSIZE_INPUT0)
+#define APP_DISPLAY_STRIDE_PIXELS      (DISPLAY_BUFFER_STRIDE_PIXELS_INPUT0)
+
+#ifndef APP_CLOUD_DEVICE_ID
+#define APP_CLOUD_DEVICE_ID            "RA8P1-001"
+#endif
+
+#define APP_CLOUD_WIFI_SSID            "iPhone"
+#define APP_CLOUD_WIFI_PASSWORD        "123456789"
+#define APP_CLOUD_HOST                 "172.20.10.6"
+#define APP_CLOUD_PORT                 (5000)
+#define APP_CLOUD_UART_INSTANCE        g_uart0
+#define APP_CLOUD_UART_NAME            "RA8P1 UART0/SCI0 P602-RXD0 P603-TXD0 -> ESP32 UART1 GPIO0-TX GPIO1-RX"
+#define APP_CLOUD_DEBUG_VERBOSE        (0U)
+
+#if (DISPLAY_HSIZE_INPUT0 != APP_DISPLAY_WIDTH)
+#error "GLCDC layer 1 horizontal size must be 1024."
+#endif
+
+#if (DISPLAY_VSIZE_INPUT0 != APP_DISPLAY_HEIGHT)
+#error "GLCDC layer 1 vertical size must be 600."
+#endif
+
+#endif /* APP_CONFIG_H_ */

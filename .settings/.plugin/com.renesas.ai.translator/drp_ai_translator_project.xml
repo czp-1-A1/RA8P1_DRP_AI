@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<DrpAiTranslatorProjectSettings>
+    <ProjectSettingsInfo>
+        <name>0</name>
+        <framework>2</framework>
+        <modelfile>D:\RA8P1\ai\application_examples\tongueexpert_seg_dataset\classifier_output_ethosu_F2_mnv2_a075_256\tongue_classifier_int8_logits12.tflite</modelfile>
+        <output_directory>conversion_results</output_directory>
+        <docker_image_name>Unused property</docker_image_name>
+        <PytorchSettingInfo>
+            <configuration_type>false</configuration_type>
+            <configuration_file/>
+            <modelname/>
+            <model_weight/>
+            <input_layer_shape/>
+        </PytorchSettingInfo>
+    </ProjectSettingsInfo>
+    <DRP-AI_TVMSettingInfo>
+        <TransSettingInfo>
+            <item key="D:\RA8P1\ai\application_examples\biohit_seg_dataset\training_output\biohit_mobilenetv2_unet_int8.tflite">conversion_results/conversion_tool_settings/biohit_mobilenetv2_unet_int8.tflite_trans_config.json</item>
+            <item key="D:\RA8P1\ai\application_examples\tongueexpert_seg_dataset\classifier_output_ethosu_F2_mnv2_a075_256\tongue_classifier_int8_concat12.tflite">conversion_results/conversion_tool_settings/tongue_classifier_int8_concat12.tflite_trans_config.json</item>
+            <item key="D:\RA8P1\ai\application_examples\tongueexpert_seg_dataset\classifier_output_ethosu_F2_mnv2_a075_256\tongue_classifier_int8.tflite">conversion_results/conversion_tool_settings/tongue_classifier_int8.tflite_trans_config.json</item>
+            <item key="D:\RA8P1\ai\application_examples\tongueexpert_seg_dataset\classifier_output_split_wt\tongue_classifier_int8.tflite">conversion_results/conversion_tool_settings/tongue_classifier_int8.tflite_trans_config.json</item>
+            <item key="D:\RA8P1\ai\application_examples\tongueexpert_seg_dataset\classifier_output_ethosu_F2_mnv2_a075_256\tongue_classifier_int8_logits12.tflite">conversion_results/conversion_tool_settings/tongue_classifier_int8_logits12.tflite_trans_config.json</item>
+        </TransSettingInfo>
+        <QuantizationSetting>
+            <item key="D:\RA8P1\ai\application_examples\biohit_seg_dataset\training_output\biohit_mobilenetv2_unet_int8.tflite">conversion_results/conversion_tool_settings/biohit_mobilenetv2_unet_int8.tflite_quant_config.json</item>
+            <item key="D:\RA8P1\ai\application_examples\tongueexpert_seg_dataset\classifier_output_ethosu_F2_mnv2_a075_256\tongue_classifier_int8_concat12.tflite">conversion_results/conversion_tool_settings/tongue_classifier_int8_concat12.tflite_quant_config.json</item>
+            <item key="D:\RA8P1\ai\application_examples\tongueexpert_seg_dataset\classifier_output_ethosu_F2_mnv2_a075_256\tongue_classifier_int8.tflite">conversion_results/conversion_tool_settings/tongue_classifier_int8.tflite_quant_config.json</item>
+            <item key="D:\RA8P1\ai\application_examples\tongueexpert_seg_dataset\classifier_output_split_wt\tongue_classifier_int8.tflite">conversion_results/conversion_tool_settings/tongue_classifier_int8.tflite_quant_config.json</item>
+            <item key="D:\RA8P1\ai\application_examples\tongueexpert_seg_dataset\classifier_output_ethosu_F2_mnv2_a075_256\tongue_classifier_int8_logits12.tflite">conversion_results/conversion_tool_settings/tongue_classifier_int8_logits12.tflite_quant_config.json</item>
+        </QuantizationSetting>
+    </DRP-AI_TVMSettingInfo>
+</DrpAiTranslatorProjectSettings>
